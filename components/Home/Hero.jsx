@@ -8,7 +8,7 @@ import { fadeUp, stagger } from "./animations";
 const stats = [
   { label: "Runs", value: "Every Wednesday & 1st Saturday" },
   { label: "Time", value: "6:00 PM, on on" },
-  { label: "Run rego", value: "NLe 30 · NLe 250" },
+  { label: "Run rego from 1 Jan 2027", value: "Wed NLe 50 · 1st Sat NLe 300" },
   { label: "Next big one", value: "Pan Africa Hash · October 2027" },
 ];
 
