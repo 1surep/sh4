@@ -111,7 +111,7 @@ const Events = () => {
               The next run is never far away
             </h2>
             <p className="mt-1.5 text-sh4-ink/80 text-base">
-              Every Wednesday and 1st Saturday, 6:00 PM. Run rego NLe 30, visitors NLe 250.
+              Every Wednesday and 1st Saturday, 6:00 PM. From 1 January 2027, run rego is NLe 50 on Wednesdays (virgins NLe 500) and NLe 300 on 1st Saturdays.
             </p>
           </div>
           <Link
